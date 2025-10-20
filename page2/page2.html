@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Flight Search</title>
+  <link rel="stylesheet" href="page2.css">
+</head>
+<body>
+  <div class="main">
+    <h1>Flight Search</h1>
+
+    <div class="main_con">
+      <div>
+        <label for="from">From:</label>
+        <input type="text" id="from" placeholder="Enter departure city">
+      </div>
+
+      <div>
+        <label for="to">To:</label>
+        <input type="text" id="to" placeholder="Enter destination city">
+      </div>
+
+      <div class="trip-type">
+        <label>Trip Type:</label>
+        <button id="roundTrip">Round Trip</button>
+        <button id="oneWay">One Way</button>
+      </div>
+
+      <div id="dateFields">
+        <div>
+          <label for="departDate">Depart Date:</label>
+          <input type="date" id="departDate">
+        </div>
+        <div id="returnDateField">
+          <label for="returnDate">Return Date:</label>
+          <input type="date" id="returnDate">
+        </div>
+      </div>
+
+      <div>
+        <label for="passengers">Passengers:</label>
+        <input type="number" id="passengers" min="1" placeholder="Enter number">
+      </div>
+
+      <div class="bottom-buttons">
+        <button id="searchFlight">Search Flight</button>
+      </div>
+    </div>
+
+    <script src="page2.js"></script>
+  </div>
+</body>
+</html>

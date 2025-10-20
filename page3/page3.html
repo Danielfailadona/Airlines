@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Flight Options</title>
+  <link rel="stylesheet" href="page3.css">
+</head>
+<body>
+  <div class="main">
+
+    <section id="flights" class="active">
+    <h2>Available Flights</h2>
+    <table id="flightTable">
+      <thead>
+        <tr>
+          <th>Flight No.</th>
+          <th>Route</th>
+          <th>Date</th>
+          <th>Time</th>
+          <th>Travel Hours</th>
+          <th>Price (₱)</th>
+          <th>Seats</th>
+          <th>Fare Type</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <section id="passenger">
+    <h2>Passenger Information</h2>
+    <form id="passengerForm">
+      <label>Full Name:</label>
+      <input type="text" id="pname" required>
+      <label>Email:</label>
+      <input type="email" id="pemail" required>
+      <label>Age:</label>
+      <input type="number" id="page" min="1" required>
+      <button type="submit">Continue</button>
+    </form>
+  </section>
+
+  <section id="summary">
+    <h2>Booking Summary</h2>
+    <div id="summaryDetails"></div>
+    <button onclick="bookNow()">Book Now</button>
+  </section>
+
+  <script src="page3.js"></script>
+  </div>
+</body>
+</html>

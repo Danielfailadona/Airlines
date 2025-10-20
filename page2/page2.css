@@ -1,0 +1,16 @@
+html{font-size: clamp(9px,2vw,20px); scroll-behavior: auto;}
+body{font-family: Arial, Helvetica, sans-serif; display: flex; align-items: center; justify-content: center;}
+
+h1 {text-align: center; color: #ffffff;}
+label {display: inline-block; width: 150px; margin: 10px 0; }
+
+.main{width: 100vw; min-height: 39vw; display: flex; align-items: center; justify-content: space-between; flex-direction: column; background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.1)), url("../images/plane_wing.jpg") no-repeat center/cover; background-size: 100% 100%; overflow-x: hidden; padding-bottom:5vw;}
+
+.main_con{height: auto; width: 90%; display: flex; flex-direction: column; align-items: flex-start; justify-content:center;}
+input, button {padding: 8px; font-size: 16px; margin: 5px; border-radius: 5px; border: 1px solid #ccc; width: 220px; }
+.trip-type button {margin-right: 10px; cursor: pointer; background-color: #007bff; color: white; border: none; padding: 8px 16px; border-radius: 5px; }
+.trip-type button.active {background-color: #28a745;}
+.bottom-buttons {text-align: center;margin-top: 20px;}
+
+button#searchFlight {background-color: #007bff; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; }
+button#searchFlight:hover {background-color: #0056b3;}
